@@ -1,0 +1,47 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    height: 100vh;
+}
+
+.container{
+    background: pink;
+    height: 250px;
+    width: 55%;
+    padding: 20px;
+    text-align: center;
+    border: none;
+    border-radius: 20px;
+    color: purple;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px,
+     rgba(0, 0, 0, 0.12) 0px -12px 30px,
+     rgba(0, 0, 0, 0.12) 0px 4px 6px,
+     rgba(0, 0, 0, 0.17) 0px 12px 13px,
+     rgba(0, 0, 0, 0.09) 0px -3px 5px;
+
+}
+
+.jokebutton{
+    background: gainsboro;
+    border: none;
+    padding: 10px;
+    border-radius: 20px;
+    font-size: 18px;
+    cursor: pointer;
+    color: chocolate;
+    font-weight: bold;
+    text-transform: uppercase;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.joke{
+    font-size: 18px;
+    font-weight: bold;
+    margin: 30px;
+}
